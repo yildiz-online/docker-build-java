@@ -1,4 +1,4 @@
-FROM ubuntu:26.10
+FROM ubuntu:27.04
 
 LABEL maintainer="Grégory Van den Borre vandenborre.gregory@hotmail.fr"
 
